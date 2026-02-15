@@ -1,0 +1,15 @@
+pydantic
+bs4
+feedparser
+tqdm
+requests
+openai
+dotenv
+sentence_transformers
+datasets
+litellm
+modal
+gradio
+chromadb
+plotly
+log_utils
